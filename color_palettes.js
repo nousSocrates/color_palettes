@@ -129,6 +129,16 @@ const palettes = [
       "--nav-bg": "#020245ff",
     },
   },
+  {
+    name: "Royal Blue Elegance",
+    colors: {
+      "--bg-color": "#bec7c7b5",
+      "--text-color": "#080808ff",
+      "--accent-color": "#8b8b86e5",
+      "--highlight-color": "#5c8ef2fc",
+      "--nav-bg": "#3a3a45ff",
+    },
+  },
 ];
 
 // Palette functions
